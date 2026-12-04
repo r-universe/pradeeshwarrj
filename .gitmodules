@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "pamflow"]
 	path = pamflow
-	url = https://github.com/pradeeshwarrj/pamflow
+	url = https://github.com/cran/pamflow
